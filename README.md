@@ -31,7 +31,6 @@ Groq was selected over traditional LLM APIs to satisfy an instant-performance mi
 - Output bounded to the top 3 critical flaws to reduce token truncation risk.
 - Automated syntax-highlighted refactoring output for fast developer consumption.
 - Strong response parsing through `json.loads()` plus Pydantic validation.
-- Model selection support for multiple Groq-hosted Llama and Mixtral options.
 
 The review output is intentionally concise and operational. The model is instructed to behave like a senior systems architect, focus on structural defects, and avoid verbose commentary that would dilute the signal.
 
